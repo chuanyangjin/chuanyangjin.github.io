@@ -200,7 +200,7 @@
   authors: '<b>Chuanyang Jin</b> and other contributors'
   venue: 'NeurIPS 2026 / ⭐️ Reported in Model Releases by OpenAI, Google, and Meta'
   intro: >
-    Agents' Last Exam (ALE) is a benchmark of 1,000+ expert-sourced, long-horizon professional workflows with verifiable outcomes, spanning 55 subfields across 13 industry clusters.
+    Agents' Last Exam (ALE) is a benchmark of 1,000+ expert-sourced, long-horizon professional workflows with verifiable outcomes.
     On its hardest tier, the average full pass rate of frontier agents is below 1%.
   links:
     - label: paper
@@ -295,7 +295,7 @@
   selected: false
   title: "A Benchmark of Expert-Level Academic Questions to Assess AI Capabilities"
   authors: 'Center for AI Safety, Scale AI, HLE Contributors Consortium'
-  venue: 'Nature 649 (8099), 1139-1146 / ⭐️ Reported in Model Releases by OpenAI, Anthropic, Google, and xAI / 📰 Featured in NYTimes and Science'
+  venue: 'Nature 649 (8099), 1139-1146 / ⭐️ Reported in Model Releases by OpenAI, Anthropic, and Google / 📰 Featured in NYTimes and Science'
   intro: >
     Humanity's Last Exam (HLE) is a multi-modal benchmark designed to be the final closed-ended academic benchmark with broad subject coverage.
     I contributed several challenging mathematics and cognitive science questions.
