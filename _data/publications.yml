@@ -98,6 +98,19 @@
     - label: tweet
       url: https://x.com/jaseweston/status/2105305463784935791
 
+- id: experiential-knowledge
+  selected: false
+  title: "Learning to Learn Experiential Knowledge"
+  authors: 'Tong Chen, Teng Xiao, Mohan Cao, <b>Chuanyang Jin</b>, Faeze Brahman, Akari Asai, Hannaneh Hajishirzi, Luke Zettlemoyer'
+  venue: 'arXiv preprint'
+  intro: >
+    We introduce <i>NoteTaker</i>, which learns what to remember from experience: a notebook model rewrites a persistent notebook after each task,
+    trained with SFT and then RL where each update is credited only by the rewards of the later tasks it can influence.
+    On 40-task streams from AppWorld, ALFWorld, and MiniGrid, our 9B notebook model raises held-out success from 33.6 to 53.8, outperforming prior memory harnesses and much larger notebook models.
+  links:
+    - label: paper
+      url: https://arxiv.org/abs/2612.06319
+
 - id: ideascientist
   selected: false
   title: "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation"
@@ -181,6 +194,26 @@
     - label: slides
       url: https://danielkhashabi.com/files/2026_apple_talk/2026-apple-reasoning-workshop-split.pdf
 
+- id: ale
+  selected: false
+  title: "Agents' Last Exam"
+  authors: '<b>Chuanyang Jin</b> and other contributors'
+  venue: 'NeurIPS 2026 / ⭐️ Reported in Model Releases by OpenAI, Google, and Meta'
+  intro: >
+    Agents' Last Exam (ALE) is a benchmark of 1,000+ expert-sourced, long-horizon professional workflows with verifiable outcomes, spanning 55 subfields across 13 industry clusters.
+    On its hardest tier, the average full pass rate of frontier agents is below 1%.
+  links:
+    - label: paper
+      url: https://arxiv.org/abs/2606.05405
+    - label: project
+      url: https://agents-last-exam.org
+    - label: code
+      url: https://github.com/rdi-berkeley/agents-last-exam
+    - label: leaderboard
+      url: https://agents-last-exam.org/leaderboard
+    - label: VentureBeat news
+      url: https://venturebeat.com/technology/surprise-upset-gpt-5-5-beats-claude-fable-5-on-brutal-new-agents-last-exam-benchmark
+
 - id: hypertrace
   selected: false
   title: "HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization"
@@ -218,7 +251,7 @@
   selected: true
   title: "SPICE: Self-Play In Corpus Environments Improves Reasoning"
   authors: 'Bo Liu, <b>Chuanyang Jin</b>, Seungone Kim, Weizhe Yuan, Wenting Zhao, Ilia Kulikov, Xian Li, Sainbayar Sukhbaatar, Jack Lanchantin, Jason Weston'
-  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Report / 📰 Featured in VentureBeat and State of AI Report 2026'
+  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Report / 📰 Featured in VentureBeat, InfoWorld, and State of AI Report 2026'
   # ⭐️ Paper of the Week by Huggingface
   intro: >
     SPICE is a reinforcement learning framework where a single model improves itself by playing two roles: a Challenger that creates tasks based on corpora, and a Reasoner that solves them.
@@ -232,6 +265,8 @@
       url: https://x.com/jaseweston/status/1983343787465150814
     - label: VentureBeat news
       url: https://venturebeat.com/ai/metas-spice-framework-lets-ai-systems-teach-themselves-to-reason
+    - label: InfoWorld news
+      url: https://www.infoworld.com/article/4088517/metas-spice-framework-pushes-ai-toward-self-learning-without-human-supervision.html
     - label: State of AI Report 2026
       url: https://www.stateof.ai/
 
@@ -260,7 +295,7 @@
   selected: false
   title: "A Benchmark of Expert-Level Academic Questions to Assess AI Capabilities"
   authors: 'Center for AI Safety, Scale AI, HLE Contributors Consortium'
-  venue: 'Nature 649 (8099), 1139-1146 / 📰 Featured in NYTimes and Science'
+  venue: 'Nature 649 (8099), 1139-1146 / ⭐️ Reported in Model Releases by OpenAI, Anthropic, Google, and xAI / 📰 Featured in NYTimes and Science'
   intro: >
     Humanity's Last Exam (HLE) is a multi-modal benchmark designed to be the final closed-ended academic benchmark with broad subject coverage.
     I contributed several challenging mathematics and cognitive science questions.
@@ -443,7 +478,7 @@
   selected: false
   title: "OpenCompass: A Universal Evaluation Platform for Foundation Models"
   authors: 'OpenCompass Team'
-  venue: 'Open-source Project / ⭐️ 7K+ GitHub Stars'
+  venue: 'Open-source Project / ⭐️ 7.6K+ GitHub Stars'
   intro: >
     OpenCompass is an LLM evaluation platform, supporting a wide range of models over 100+ datasets.
   links:
