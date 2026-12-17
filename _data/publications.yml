@@ -35,7 +35,7 @@
 - id: aligning-autoresearch
   selected: true
   title: "Aligning Autoresearch: Co-Improvement between Agents and Humans"
-  authors: '<b>Chuanyang Jin</b>*, Tianjian Li*, Seungone Kim*, Tong Chen, John Hoffman, Yoram Bachrach, Pedro Rodriguez, Ping Yu, Eryk Helenowski, Swarnadeep Saha, Jack Lanchantin, Weizhe Yuan, Ilia Kulikov, Jason Weston'
+  authors: '<b>Chuanyang Jin</b>*, Tianjian Li*, Seungone Kim*, Tong Chen, Winnie Yang, John Hoffman, Yoram Bachrach, Pedro Rodriguez, Ping Yu, Eryk Helenowski, Swarnadeep Saha, Jack Lanchantin, Weizhe Yuan, Ilia Kulikov, Jason Weston'
   venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Report'
   intro: >
     While the AI community races toward RSI, we're exploring an alternative path: recursive human–AI co-improvement.
