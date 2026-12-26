@@ -53,8 +53,8 @@ this .hero-bio (positioning context, and its in-text link style).
 <div class="peek-card" id="peek-rsi">
 <div class="peek-head">Responsible Recursive Self-Improvement</div>
 <ul>
-<li>I lead <a href="https://arxiv.org/abs/2610.38882">Aligning Autoresearch</a>, which explores recursive human–AI co-improvement as a path toward human-aligned self-improvement.</li>
-<li>We study AI agents that do research: <a href="https://arxiv.org/abs/2610.04074">IdeaScientist</a> for grounded scientific ideation, <a href="https://arxiv.org/abs/2610.19159">Into the Unknown</a> for open scientific research problems, and <a href="https://facebookresearch.github.io/RAM/blogs/autobench/">AutoBenchmark</a> for benchmark creation and the role of humans.</li>
+<li>I co-lead <a href="https://arxiv.org/abs/2610.38882">Aligning Autoresearch</a>, which explores recursive human–AI co-improvement and human-aligned self-improvement.</li>
+<li>We study AI agents that do research: <a href="https://arxiv.org/abs/2610.04074">IdeaScientist</a> for grounded scientific ideation, <a href="https://arxiv.org/abs/2610.19159">Into the Unknown</a> for open scientific research problems, and <a href="https://facebookresearch.github.io/RAM/blogs/autobench/">AutoBenchmark</a> for automating benchmark creation.</li>
 <li>We develop models that improve themselves: <a href="https://arxiv.org/abs/2510.24684">SPICE</a> through self-play grounded in corpora, <a href="https://arxiv.org/abs/2606.23525">SelfCompact</a> by compacting their own context, and <a href="https://facebookresearch.github.io/RAM/blogs/self_improving_memory/">Self-Improving Memory</a> by distilling self-discovered memory behaviors into their weights.</li>
 </ul>
 </div>
