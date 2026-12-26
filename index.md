@@ -38,7 +38,7 @@ this .hero-bio (positioning context, and its in-text link style).
 <div class="peek-head">Reasoning about Human Interaction</div>
 <!-- Developing AI that can continuously perceive, reason about, and respond to human behavior and cognition. -->
 <ul>
-<li>I lead <a href="/mmtom-qa">MMToM-QA</a> (ACL'24 Outstanding Paper) and <a href="/AutoToM/">AutoToM</a> (NeurIPS'25 Spotlight), which push the frontier of machine Theory of Mind (ToM) by teaching AI systems to understand people's minds from their behavior.</li>
+<li>I lead <a href="/mmtom-qa">MMToM-QA</a> (ACL'24 Outstanding Paper) and <a href="/AutoToM/">AutoToM</a> (NeurIPS'25 Spotlight), establishing fundamental benchmarks and methods for understanding people's minds from their behavior.</li>
 <li>We advance machine Theory of Mind by <a href="/mmtom-qa">grounding it in cognitive theories</a> and <a href="/mmtom-qa">multi-modal</a> / <a href="https://scai.cs.jhu.edu/projects/MuMA-ToM/">multi-agent</a> / <a href="https://arxiv.org/abs/2506.23046">multi-perspective</a> data, <a href="https://scai.cs.jhu.edu/MindZero/">learning it self-supervised from human actions</a>, and <a href="/AutoToM/">scaling mental inference to long-horizon, complex scenarios</a>.</li>
 </ul>
 </div>
