@@ -27,10 +27,10 @@ I have spent time at [Meta FAIR](https://ai.meta.com/research/) (2025, 2026) and
 <!-- My first-author works -->
 <!-- I was a research intern at [MIT](https://www.mit.edu/) (2023), advised by [Josh Tenenbaum](https://cocosci.mit.edu/josh-tenenbaum/). -->
 
-My research has focused on socially intelligent agents that <a class="peek-trigger" href="#peek-reason" aria-controls="peek-reason">reason about</a> and <a class="peek-trigger" href="#peek-learn" aria-controls="peek-learn">learn from human interaction</a>. I'm currently working on recursive self-improvement and human-AI co-improvement.
+My research has focused on socially intelligent agents that <a class="peek-trigger" href="#peek-reason" aria-controls="peek-reason">reason about</a> and <a class="peek-trigger" href="#peek-learn" aria-controls="peek-learn">learn from human interaction</a>. I'm currently working on <a class="peek-trigger" href="#peek-rsi" aria-controls="peek-rsi">recursive self-improvement and human-AI co-improvement</a>.
 
 {% comment %}
-Research cards for the two links above. site.js opens each one under its link (hover on desktop, tap on
+Research cards for the three links above. site.js opens each one under its link (hover on desktop, tap on
 touch screens); without JavaScript they sit under the paragraph and the links jump to them. Keep them inside
 this .hero-bio (positioning context, and its in-text link style).
 {% endcomment %}
@@ -48,6 +48,14 @@ this .hero-bio (positioning context, and its in-text link style).
 <ul>
 <li>We advocate for an <a href="https://arxiv.org/abs/2509.25137">era of real-world human interaction</a>, where models learn from natural human interaction for continual improvement and personalized alignment.</li>
 <li>We introduce <a href="https://arxiv.org/abs/2509.25137">RL from Human Interaction (RLHI)</a> for learning from in-the-wild user conversations, <a href="https://thoughttrace-project.github.io">ThoughtTrace</a> for learning from users' unspoken thoughts, and <a href="https://facebookresearch.github.io/RAM/blogs/autointeract/">AutoInteract</a> for training agents to interact with humans.</li>
+</ul>
+</div>
+<div class="peek-card" id="peek-rsi">
+<div class="peek-head">Responsible Recursive Self-Improvement</div>
+<ul>
+<li>I lead <a href="https://arxiv.org/abs/2610.38882">Aligning Autoresearch</a>, which explores recursive human–AI co-improvement as a path toward human-aligned self-improvement.</li>
+<li>We study AI agents that do research: <a href="https://arxiv.org/abs/2610.04074">IdeaScientist</a> for grounded scientific ideation, <a href="https://arxiv.org/abs/2610.19159">Into the Unknown</a> for open scientific research problems, and <a href="https://facebookresearch.github.io/RAM/blogs/autobench/">AutoBenchmark</a> for benchmark creation and the role of humans.</li>
+<li>We develop models that improve themselves: <a href="https://arxiv.org/abs/2510.24684">SPICE</a> through self-play grounded in corpora, <a href="https://arxiv.org/abs/2606.23525">SelfCompact</a> by compacting their own context, and <a href="https://facebookresearch.github.io/RAM/blogs/self_improving_memory/">Self-Improving Memory</a> by distilling self-discovered memory behaviors into their weights.</li>
 </ul>
 </div>
 
@@ -108,10 +116,10 @@ Besides academics, I enjoy playing Go, piano, badminton, swimming, and [so much 
 <div class="page">
 <div class="sec-head"><h2 class="sec-title" id="awards-honors">Awards &amp; Honors</h2></div>
 <ul class="log award-list">
-  <li><span><span class="award">Best Paper Award, ICML 2026 RLxF Workshop</span></span> <span class="award-year">2026</span></li>
+  <li><span><span class="award">Best Paper Award (first author), ICML 2026 RLxF Workshop</span></span> <span class="award-year">2026</span></li>
   <li><span><span class="award">Amazon AI PhD Fellowship</span></span> <span class="award-year">2025</span></li>
   <li><span>Notable Reviewer Award, ICLR 2025</span> <span class="award-year">2025</span></li>
-  <li><span><span class="award">Outstanding Paper Award, ACL 2024</span></span> <span class="award-year">2024</span></li>
+  <li><span><span class="award">Outstanding Paper Award (first author), ACL 2024</span></span> <span class="award-year">2024</span></li>
   <li><span>Presidential Honors Scholar and Summa cum Laude, New York University</span> <span class="award-year">2024</span></li>
   <li><span><span class="award">Computer Science Prize for the Most Promising Student, New York University (1 person/year)</span></span> <span class="award-year">2023</span></li>
   <li><span>Dean's Undergraduate Research Fund, New York University</span> <span class="award-year">2023</span></li>

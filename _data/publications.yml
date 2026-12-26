@@ -134,7 +134,7 @@
   selected: false
   title: "Into the Unknown: Benchmarking AI Agents on Open Scientific Research Problems"
   authors: 'Seungone Kim, Jiayi Geng, Young-Jun Lee, Bo Liu, Juyoung Suk, Nicholas Lubbers, Mitchell Wood, Marcus Noack, Yong-Xin Yao, Yuan Shi, Roxana Bujack, Cristina Garcia Cardona, Austin Rodriguez, Ilon Joseph, Woojin Cho, Zora Zhiruo Wang, <b>Chuanyang Jin</b>, Ian Wu, Apurva Gandhi, Tianjian Li, Weiwei Sun, Carolin Lawrence, Kiril Gashteovski, Dongyeop Kang, Jay Shin, Akari Asai, Graham Neubig, Sean Welleck'
-  venue: 'arXiv preprint'
+  venue: 'arXiv preprint / ⭐️ Huggingface Daily Papers Top-3'
   intro: >
     We introduce <i>Into the Unknown</i>, a benchmark that gives an agent a science paper and an unpublished follow-up direction from scientists at DOE national laboratories, and asks it to write the follow-up paper.
     Across nine frontier agents, none of the 135 submissions meets all of the scientists’ conditions, and 114 fail our integrity check, often by claiming work that was never done.
@@ -234,7 +234,7 @@
   selected: true
   title: "The Era of Real-World Human Interaction: RL from User Conversations"
   authors: '<b>Chuanyang Jin</b>, Jing Xu, Bo Liu, Leitian Tao, Olga Golovneva, Tianmin Shu, Wenting Zhao, Xian Li, Jason Weston'
-  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Report / 🔍 Invited Talk at Meta TBD Lab, Google Research, WashU, Northwestern and UW / ⭐️ Paper of the Week by Huggingface, DAIR.AI, and TuringPost'
+  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Report / 🔍 Invited Talks at Meta TBD Lab, Google Research, WashU, Northwestern and UW / ⭐️ Paper of the Week by Huggingface, DAIR.AI, and TuringPost'
   intro: >
     We posit that to achieve continual model improvement and multifaceted alignment, future models must learn from natural human interaction.
     We introduce Reinforcement Learning from Human Interaction (RLHI), a paradigm that learns directly from in-the-wild user conversations, leveraging organic replies and long-term history as learning signals.
@@ -370,7 +370,7 @@
 
 - id: wm-abench
   selected: false
-  title: "Do VLMs have internal World Models? Towards an Atomic Evaluation"
+  title: "Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation"
   authors: 'Qiyue Gao*, Xinyu Pi*, Kevin Liu, Junrong Chen, Ruolan Yang, Xinqi Huang, Xinyu Fang, Lu Sun, Gautham Kishore, Bo Ai, Stone Tao, Mengyang Liu, Jiaxi Yang, Chao-Jung Lai, <b>Chuanyang Jin</b>, Jiannan Xiang, Benhao Huang, Zeming Chen, David Danks, Hao Su, Tianmin Shu, Ziqiao Ma, Lianhui Qin, Zhiting Hu'
   venue: 'ACL 2025 Findings / ⭐️ Huggingface Daily Papers Top-3'
   intro: >
@@ -407,7 +407,7 @@
   selected: true
   title: "MMToM-QA: Multimodal Theory of Mind Question Answering"
   authors: '<b>Chuanyang Jin</b>, Yutong Wu, Jing Cao, Jiannan Xiang, Yen-Ling Kuo, Zhiting Hu, Tomer Ullman, Antonio Torralba, Joshua Tenenbaum, Tianmin Shu'
-  venue: 'ACL 2024 <span class="award">Outstanding Paper Award</span> / 🔍 Invited Talk at UW / 📰 Featured in Futurity, Synced, and JHU News'
+  venue: 'ACL 2024 <span class="award">Outstanding Paper Award</span> / 🔍 Invited Talk at UW / 📰 Featured in Futurity, Synced, and JHU News / ⭐️ Featured as a CVPR 2026 Challenge'
   intro: >
     Can machines understand people's minds from multimodal inputs?
     We introduce a comprehensive benchmark, MMToM-QA, and highlight key limitations in current multimodal LLMs.
@@ -432,7 +432,7 @@
 
 - id: agi-survey
   selected: false
-  title: "How Far Are We From AGI?"
+  title: "How Far Are We From AGI: Are LLMs All We Need?"
   authors: 'Tao Feng*, <b>Chuanyang Jin</b>*, Jingyu Liu*, Kunlun Zhu*, Haoqin Tu, Zirui Cheng, Guanyu Lin, Jiaxuan You'
   venue: 'TMLR 2024 / ICLR 2024 AGI Workshop <span class="award">Spotlight</span>'
   intro: >

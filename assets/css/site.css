@@ -743,7 +743,8 @@ main > section:last-child {
   color: var(--ink);
 }
 
-/* Research cards: the bio's "reason about" / "learn from human interaction" links open a floating
+/* Research cards: the bio's "reason about" / "learn from human interaction" / "recursive
+   self-improvement and human-AI co-improvement" links open a floating
    card under the link (site.js: hover with a fine pointer, click or tap anywhere, Escape closes).
    Without JavaScript the cards sit under the paragraph and the links jump to them. */
 .hero-bio {
