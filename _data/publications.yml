@@ -59,7 +59,7 @@
   selected: false
   title: "Self-Improving Memory: Meta-Optimization and Harness Distillation for Continual Learning Agents"
   authors: 'Tong Chen, <b>Chuanyang Jin</b>, Eryk Helenowski, Weizhe Yuan, Jason Weston, Ilia Kulikov, Xian Li, Swarnadeep Saha'
-  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Blog'
+  venue: '<img src="/assets/img/logos/meta-logo.svg" alt="Meta" style="height: 0.95em; display: inline; vertical-align: -0.12em; margin-right: 3px;">Technical Blog / ❤️ 6K+ Twitter Likes'
   intro: >
     Recent work on agent memory shows how memory helps agents improve through experience.
     But training this capability is challenging: we lack demonstrations of good memory behavior (what to remember, how to organize it, and when to retrieve it).
@@ -98,6 +98,19 @@
     - label: tweet
       url: https://x.com/jaseweston/status/2105305463784935791
 
+- id: polyphonic-agents
+  selected: false
+  title: "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence"
+  authors: 'Yihong Tang, Guilong Li, Chunwei Yang, Fengjie Liang, Junlin He, Ao Qu, Weipeng Deng, Dingyi Zhuang, Zihan Wang, <b>Chuanyang Jin</b>, Haolun Wu, Tong Nie, Sicong Jiang, Yu Tang, Bang Liu, Lijun Sun, Issam H. Laradji, Spandana Gella'
+  venue: 'AAAI 2027 WMAC Workshop <span class="award">Oral</span>'
+  intro: >
+    We build <i>Agent Stave</i>, an infrastructure that evaluates agent frameworks for automated discovery under identical settings, and find that existing multi-agent methods do not consistently outperform their single-agent counterparts.
+    We propose <i>Polyphonic Agents</i>, where parallel agent tracks each search along an assigned direction and, at scheduled migrations, decide whether to ignore, combine, or adopt promising candidates from other tracks.
+    It achieves 906 cycles on Anthropic's kernel task and 99.1% density on polyomino packing, the best reported results to date, and outperforms existing methods on eight FrontierCS and FrontierOR tasks.
+  links:
+    - label: paper
+      url: https://arxiv.org/abs/2612.30761
+
 - id: experiential-knowledge
   selected: false
   title: "Learning to Learn Experiential Knowledge"
@@ -115,7 +128,7 @@
   selected: false
   title: "IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation"
   authors: 'Jiarui Liu, Renjie Tao, Yiwei Liao, <b>Chuanyang Jin</b>, Kai Sun, Xiao Yang, Xinyuan Zhang, Xilun Chen, Zhuangqun Huang, Lechen Zhang, Yongjin Yang, Yinghui He, Weihao Xuan, Rakesh Wanga, Anuj Kumar, Mona T. Diab, Wen-tau Yih, Xin Luna Dong'
-  venue: 'arXiv preprint'
+  venue: 'arXiv preprint / ❤️ 2.5K+ Twitter Likes'
   intro: >
     We introduce <i>IdeaScientist</i>, which splits research ideation into gap finding, innovation, and report writing, trains each role with reinforcement learning,
     and draws solutions from analogous problems across fields using the 2.77M-idea Svalbard Idea Vault.
